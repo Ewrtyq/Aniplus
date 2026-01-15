@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/App.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/model/Status.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/model/Anime.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/model/WatchLog.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/model/ActionType.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/model/UndoAction.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/repo/AnimeRepository.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/repo/WatchLogRepository.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/service/ValidationService.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/service/SortService.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/service/SearchService.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/controller/AppController.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/view/LoginView.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/view/HomeView.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/view/AnimeListView.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/view/AnimeFormView.java</file>
+            <file>file:/C:/Users/rajbh/OneDrive/Desktop/Java/AniPulse/src/anipulse/view/DashboardView.java</file>
+        </group>
+    </open-files>
+</project-private>
